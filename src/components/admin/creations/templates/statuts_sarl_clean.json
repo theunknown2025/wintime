@@ -1,0 +1,154 @@
+{
+    "document": {
+        "filename": "Projet statuts SARL.docx",
+        "type": "SARL Statuts Maroc",
+        "source_file": "turn0file0"
+    },
+    "company_information": {
+        "denomination_sociale": "{Dénomination sociale}",
+        "forme_juridique": "SARL",
+        "capital_social_lettres": "{Montant du capital en lettres}",
+        "capital_social_chiffres": "{Montant du capital chiffres}",
+        "siege_social": "{Adresse domiciliation}"
+    },
+    "associes": [
+        {
+            "associe_id": 1,
+            "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        },
+        {
+            "associe_id": 2,
+            "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        },
+        {
+            "associe_id": 3,
+            "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        }
+    ],
+    "gerants": [
+        {
+            "gerant_id": 1,
+            "civilite_nom_prenom": "{Titre de civilité ; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        },
+        {
+            "gerant_id": 2,
+            "civilite_nom_prenom": "{Titre de civilité ; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        }
+    ],
+    "objet_social": {
+        "main_object": "{ l’objet social }",
+        "general_text_block": {
+            "start_marker": "<START_OBJET_SOCIAL_GENERAL>",
+            "end_marker": "<END_OBJET_SOCIAL_GENERAL>",
+            "notes": "Insert the long general text describing indirect operations and general scope."
+        }
+    },
+    "capital_social": {
+        "montant_lettres": "{ Montant du capital en lettres }",
+        "montant_chiffres": "{ Montant du capital en chiffres }",
+        "nombre_parts_lettres": "{Le montant du capital divisé par 100 en lettres}",
+        "nombre_parts_chiffres": "{Le montant du capital divisé par 100 en chiffres}",
+        "valeur_nominale_part": "100 DH",
+        "apports": [
+            {
+                "associe_id": 1,
+                "nom_associe": "{Titre de civilité ; Prénom ; Nom}",
+                "apport_lettres": "{Montant quote part du capital en lettres ASSOCIE 1}",
+                "apport_chiffres": "{Montant du quote part du capital en chiffres ASSOCIE 1}"
+            },
+            {
+                "associe_id": 2,
+                "nom_associe": "{Titre de civilité ; Prénom ; Nom}",
+                "apport_lettres": "{Montant quote part du capital en lettres ASSOCIE 2}",
+                "apport_chiffres": "{Montant du quote part du capital en chiffres ASSOCIE 2}"
+            },
+            {
+                "associe_id": 3,
+                "nom_associe": "{Titre de civilité ; Prénom ; Nom}",
+                "apport_lettres": "{Montant quote part du capital en lettres ASSOCIE 3}",
+                "apport_chiffres": "{Montant du quote part du capital en chiffres ASSOCIE 3}"
+            }
+        ],
+        "repartition_parts": [
+            {
+                "associe_id": 1,
+                "parts_lettres": "{Le montant du capital divisé par 100 en lettres}",
+                "parts_chiffres": "{Le montant du capital divisé par 100 en chiffres}"
+            },
+            {
+                "associe_id": 2,
+                "parts_lettres": "{Le montant du capital divisé par 100 en lettres}",
+                "parts_chiffres": "{Le montant du capital divisé par 100 en chiffres}"
+            },
+            {
+                "associe_id": 3,
+                "parts_lettres": "{Le montant du capital divisé par 100 en lettres}",
+                "parts_chiffres": "{Le montant du capital divisé par 100 en chiffres}"
+            }
+        ]
+    },
+    "sections_general_text": [
+        {
+            "article": "ARTICLE 1",
+            "title": "FORME",
+            "start_marker": "<START_ARTICLE_1>",
+            "end_marker": "<END_ARTICLE_1>"
+        },
+        {
+            "article": "ARTICLE 2",
+            "title": "DENOMINATION SOCIALE",
+            "start_marker": "<START_ARTICLE_2>",
+            "end_marker": "<END_ARTICLE_2>"
+        },
+        {
+            "article": "ARTICLE 4",
+            "title": "SIEGE SOCIAL",
+            "start_marker": "<START_ARTICLE_4>",
+            "end_marker": "<END_ARTICLE_4>"
+        },
+        {
+            "article": "ARTICLE 5",
+            "title": "DUREE DE LA SOCIETE",
+            "start_marker": "<START_ARTICLE_5>",
+            "end_marker": "<END_ARTICLE_5>"
+        },
+        {
+            "article": "ARTICLE_7_to_38",
+            "title": "All standard SARL legal clauses",
+            "start_marker": "<START_GENERAL_ARTICLES>",
+            "end_marker": "<END_GENERAL_ARTICLES>",
+            "notes": "These are standard legal clauses; insert full text if needed."
+        }
+    ],
+    "signature_block": {
+        "lieu": "Casablanca",
+        "date": "{Date du Jour}",
+        "signatures": [
+            "NOM ASSOCIE 1",
+            "NOM ASSOCIE 2",
+            "NOM ASSOCIE 3",
+            "NOM GERANT 1",
+            "NOM GERANT 2"
+        ]
+    }
+}

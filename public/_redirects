@@ -1,0 +1,8 @@
+# Redirect all routes to index.html for client-side routing
+/*    /index.html   200
+
+# API routes (if you have any)
+/api/*  /api/:splat  200
+
+# Auth callback should be handled by the React app
+/auth/*  /index.html  200

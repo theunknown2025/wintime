@@ -1,0 +1,104 @@
+{
+    "document": {
+        "filename": "Modèle Assemblée générale constitutive SAS.doc",
+        "type": "Assemblée Générale Constitutive – SAS",
+        "source_file": "turn2file0"
+    },
+    "societe": {
+        "denomination_sociale": "{Dénomination sociale}",
+        "forme_juridique": "SAS",
+        "capital_social_lettres": "{Montant du capital en lettres}",
+        "capital_social_chiffres": "{Montant du capital en lettres} DIRHAMS",
+        "adresse_domiciliation": "{Adresse domiciliation}"
+    },
+    "assemblee": {
+        "type": "Assemblée Générale Constitutive",
+        "ordre_du_jour": [
+            "Approbation des Statuts de la Société",
+            "Prise en charge des actes de gestion antérieurs",
+            "Désignation du 1er Président et fixation des pouvoirs",
+            "Désignation du Directeur Général et fixation des pouvoirs",
+            "Signature Sociale"
+        ]
+    },
+    "fondateurs_actionnaires": [
+        {
+            "actionnaire_id": 1,
+            "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        },
+        {
+            "actionnaire_id": 2,
+            "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+            "date_naissance": "{Date de naissance}",
+            "adresse_postale": "{Adresse postale}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}"
+        }
+    ],
+    "resolutions": [
+        {
+            "resolution_id": 1,
+            "title": "Approbation des Statuts",
+            "decision": "Approuvés à l’unanimité",
+            "general_text_block": {
+                "start_marker": "<START_RESOLUTION_1>",
+                "end_marker": "<END_RESOLUTION_1>"
+            }
+        },
+        {
+            "resolution_id": 2,
+            "title": "Actes de gestion antérieurs",
+            "decision": "Adoptée à l’unanimité",
+            "general_text_block": {
+                "start_marker": "<START_RESOLUTION_2>",
+                "end_marker": "<END_RESOLUTION_2>"
+            }
+        },
+        {
+            "resolution_id": 3,
+            "title": "Désignation du 1er Président",
+            "informations_president": {
+                "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+                "date_naissance": "{Date de naissance}",
+                "adresse_postale": "{Adresse postale}",
+                "type_piece_identite": "{Type de pièce d’identité}",
+                "numero_piece_identite": "{n° de la pièce d’identité}"
+            },
+            "decision": "Adoptée à l’unanimité"
+        },
+        {
+            "resolution_id": 4,
+            "title": "Désignation du Directeur Général",
+            "informations_directeur_general": {
+                "civilite_nom_prenom": "{Titre de civilité; Prénom ; Nom}",
+                "date_naissance": "{Date de naissance}",
+                "adresse_postale": "{Adresse postale}",
+                "type_piece_identite": "{Type de pièce d’identité}",
+                "numero_piece_identite": "{n° de la pièce d’identité}"
+            },
+            "pouvoirs_specifiques": [
+                "Acquisition ou cession de biens ou titres",
+                "Recours à l’emprunt",
+                "Action en justice ou transaction"
+            ],
+            "decision": "Adoptée à l’unanimité"
+        },
+        {
+            "resolution_id": 5,
+            "title": "Signature Sociale",
+            "decision": "Adoptée à l’unanimité",
+            "general_text_block": {
+                "start_marker": "<START_RESOLUTION_5>",
+                "end_marker": "<END_RESOLUTION_5>"
+            }
+        }
+    ],
+    "signature_block": {
+        "lieu": "Casablanca",
+        "date": "{Date du Jour}"
+    }
+}

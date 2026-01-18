@@ -1,0 +1,10 @@
+# Ignore common folders
+node_modules
+dist
+dist-ssr
+
+# Ignore logs
+*.log
+
+# Allow .env.local for AI features
+# (DO NOT include *.local here)

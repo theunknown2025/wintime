@@ -1,0 +1,81 @@
+{
+    "document": {
+        "filename": "Modèle Mandat.docx",
+        "type": "Mandat de création de société",
+        "source_file": "turn1file0"
+    },
+    "mandants": [
+        {
+            "gerant_id": 1,
+            "civilite_nom_prenom": "{Titre de civilité ; Prénom ; Nom}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}",
+            "societe": "{Dénomination sociale}",
+            "adresse_domiciliation": "{Adresse domiciliation}",
+            "ice": "{ n° ICE }"
+        },
+        {
+            "gerant_id": 2,
+            "civilite_nom_prenom": "{Titre de civilité ; Prénom ; Nom}",
+            "type_piece_identite": "{Type de pièce d’identité}",
+            "numero_piece_identite": "{n° de la pièce d’identité}",
+            "societe": "{Dénomination sociale}",
+            "adresse_domiciliation": "{Adresse domiciliation}",
+            "ice": "{ n° ICE }"
+        }
+    ],
+    "mandataire": {
+        "raison_sociale": "WT SERVICES",
+        "rc": "559481",
+        "adresse": "Casablanca, rue Abou Zaid Eddaboussi",
+        "representant": "Gérant ou personne désignée"
+    },
+    "articles": [
+        {
+            "article": 1,
+            "title": "Objet du mandat",
+            "specific_items": {
+                "societe_concernee": "{ Dénomination sociale }"
+            },
+            "general_text_block": {
+                "start_marker": "<START_ARTICLE_1>",
+                "end_marker": "<END_ARTICLE_1>"
+            }
+        },
+        {
+            "article": 2,
+            "title": "Durée du mandat",
+            "general_text_block": {
+                "start_marker": "<START_ARTICLE_2>",
+                "end_marker": "<END_ARTICLE_2>"
+            }
+        },
+        {
+            "article": 3,
+            "title": "Engagement du Mandant",
+            "general_text_block": {
+                "start_marker": "<START_ARTICLE_3>",
+                "end_marker": "<END_ARTICLE_3>"
+            }
+        },
+        {
+            "article": 4,
+            "title": "Limitation de responsabilité du Mandataire",
+            "general_text_block": {
+                "start_marker": "<START_ARTICLE_4>",
+                "end_marker": "<END_ARTICLE_4>"
+            }
+        }
+    ],
+    "signature_block": {
+        "lieu": "[Ville]",
+        "date": "[Date]",
+        "signatures": {
+            "mandants": [
+                "{Titre de civilité ; Prénom ; Nom} (INFORMATIONS GERANT 1)",
+                "{Titre de civilité ; Prénom ; Nom} (INFORMATIONS GERANT 1)"
+            ],
+            "mandataire": "WT SERVICES"
+        }
+    }
+}

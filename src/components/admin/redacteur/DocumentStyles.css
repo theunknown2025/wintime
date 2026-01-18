@@ -1,0 +1,248 @@
+/* TinyMCE A4 Document Editor Styles */
+
+/* TinyMCE Editor Container */
+.tox-tinymce {
+  border: none !important;
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.1),
+    0 8px 16px rgba(0, 0, 0, 0.06) !important;
+  border-radius: 0 0 8px 8px !important;
+  overflow: hidden;
+  position: relative;
+  background: #f5f5f5;
+  width: 100% !important;
+}
+
+/* Toolbar Styling */
+.tox-editor-header {
+  background: linear-gradient(to bottom, #f8f9fa, #f1f3f4) !important;
+  border-bottom: 1px solid #dee2e6 !important;
+  border-radius: 0 !important;
+  padding: 4px 8px !important;
+}
+
+.tox-toolbar {
+  background: transparent !important;
+  border: none !important;
+  padding: 6px 4px !important;
+}
+
+.tox-toolbar__group {
+  background: transparent !important;
+  margin: 0 4px !important;
+  border: none !important;
+}
+
+.tox-tbtn {
+  margin: 0 1px !important;
+  border-radius: 4px !important;
+  transition: background-color 0.2s ease !important;
+}
+
+.tox-tbtn:hover {
+  background: rgba(0, 0, 0, 0.08) !important;
+}
+
+.tox-tbtn--enabled {
+  background: #e3f2fd !important;
+  color: #1976d2 !important;
+}
+
+/* Editor Content Area */
+.tox-edit-area {
+  background: #f5f5f5 !important;
+  border: none !important;
+  padding: 20px !important;
+}
+
+.tox-edit-area__iframe {
+  border: none !important;
+  background: white !important;
+  box-shadow: 
+    0 0 0 1px #e0e0e0,
+    0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  margin: 0 auto !important;
+  width: 794px !important; /* A4 width */
+  border-radius: 6px !important;
+  display: block !important;
+}
+
+/* Hide status bar */
+.tox-statusbar {
+  display: none !important;
+}
+
+/* Page Break Indicators */
+.page-break-manual {
+  border-top: 2px dashed #6c757d !important;
+  margin: 20px 0 !important;
+  padding-top: 20px !important;
+  position: relative;
+  page-break-before: always;
+}
+
+.page-break-manual::before {
+  content: "Page suivante";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 2px 8px;
+  font-size: 11px;
+  color: #6c757d;
+  border: 1px solid #dee2e6;
+  border-radius: 3px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-break-auto {
+  border-top: 1px dashed #adb5bd !important;
+  margin: 10px 0 !important;
+  position: relative;
+  height: 1px;
+}
+
+.page-break-auto::after {
+  content: "--- Fin de page ---";
+  position: absolute;
+  top: -8px;
+  right: 0;
+  background: white;
+  padding: 0 5px;
+  font-size: 10px;
+  color: #6c757d;
+  font-style: italic;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .tox-edit-area__iframe {
+    width: 95% !important;
+    max-width: 794px !important;
+  }
+}
+
+@media (max-width: 992px) {
+  .tox-edit-area__iframe {
+    width: 90% !important;
+    max-width: 794px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .tox-edit-area__iframe {
+    width: 100% !important;
+    border-radius: 0 !important;
+  }
+  
+  .tox-edit-area {
+    padding: 10px !important;
+  }
+  
+  .tox-toolbar {
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .tox-toolbar__group {
+    display: inline-flex;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .tox-tinymce {
+    box-shadow: none !important;
+    border: none !important;
+  }
+  
+  .tox-editor-header {
+    display: none !important;
+  }
+  
+  .tox-edit-area {
+    background: white !important;
+    padding: 0 !important;
+  }
+  
+  .tox-edit-area__iframe {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  
+  .page-break-manual::before,
+  .page-break-auto::after {
+    display: none;
+  }
+}
+
+/* Focus and Active States */
+.tox-tinymce.tox-tinymce--focus {
+  box-shadow: 
+    0 0 0 2px #4f46e5,
+    0 2px 4px rgba(0, 0, 0, 0.1),
+    0 8px 16px rgba(0, 0, 0, 0.06) !important;
+}
+
+.tox-tinymce.tox-tinymce--focus .tox-edit-area__iframe {
+  border-color: #4f46e5 !important;
+}
+
+/* Sidebar Toggle Button Styles */
+.sidebar-toggle-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1000;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 0 8px 8px 0;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.sidebar-toggle-button:hover {
+  background: #f9fafb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.sidebar-toggle-button:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+/* Sidebar Animation */
+.sidebar-container {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.sidebar-container.hidden {
+  width: 0 !important;
+  padding-right: 0 !important;
+  transform: translateX(-100%);
+}
+
+.sidebar-container.visible {
+  transform: translateX(0);
+}
+
+/* Editor Area Animation */
+.editor-area {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.editor-area.sidebar-hidden {
+  width: 100% !important;
+  padding-left: 48px; /* Space for toggle button */
+}
+
+.editor-area.sidebar-visible {
+  width: 75% !important;
+} 
